@@ -1,6 +1,6 @@
 Welcome to the ideas wiki!
 
-# NGRX
+# @ngrx
 * [RxJS: Avoiding switchMap-Related Bugs](https://blog.angularindepth.com/switchmap-bugs-b6de69155524)
 
 # Components
